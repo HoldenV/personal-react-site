@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useState } from "react";
 import {
   CircleMarker,
   MapContainer,
@@ -8,14 +8,8 @@ import {
 } from "react-leaflet";
 import "leaflet/dist/leaflet.css";
 import type { LatLngBoundsExpression } from "leaflet";
-import travels from "../data/travels.json";
+import type { TravelEntry, TravelTrip } from "../data/travelTrips";
 import "./Travels.css";
-
-type TravelEntry = Omit<(typeof travels.entries)[number], "photos"> & {
-  photos: { src: string; alt: string }[];
-};
-const entries = travels.entries as TravelEntry[];
-const sideTripIds = new Set(["seattle", "forks"]);
 
 function MapViewport({
   entries,
@@ -40,10 +34,12 @@ function MapViewport({
 
 function TravelsMap({
   entries,
+  sideTrips,
   selectedId,
   onSelect,
 }: {
   entries: TravelEntry[];
+  sideTrips: TravelTrip["sideTrips"];
   selectedId: string;
   onSelect: (id: string) => void;
 }) {
@@ -58,12 +54,20 @@ function TravelsMap({
       ) as LatLngBoundsExpression,
     [entries],
   );
+  const sideTripStopIds = new Set(sideTrips?.flatMap((sideTrip) => sideTrip.stops) ?? []);
   const mainRoute = entries
-    .filter((entry) => !sideTripIds.has(entry.id))
+    .filter((entry) => !sideTripStopIds.has(entry.id))
     .map((entry) => [entry.coordinates.lat, entry.coordinates.lng] as [number, number]);
-  const sideRoute = entries
-    .filter((entry) => entry.id === "spokane" || sideTripIds.has(entry.id))
-    .map((entry) => [entry.coordinates.lat, entry.coordinates.lng] as [number, number]);
+  const entriesById = new Map(entries.map((entry) => [entry.id, entry]));
+  const sideRoutes = (sideTrips ?? []).map((sideTrip) =>
+    [sideTrip.from, ...sideTrip.stops].map((id) => {
+      const entry = entriesById.get(id);
+      if (!entry) {
+        throw new Error(`Unknown travel entry "${id}" in side trip.`);
+      }
+      return [entry.coordinates.lat, entry.coordinates.lng] as [number, number];
+    }),
+  );
 
   return (
     <MapContainer
@@ -81,11 +85,14 @@ function TravelsMap({
         positions={mainRoute}
         pathOptions={{ color: "#818cf8", weight: 3 }}
       />
-      <Polyline
-        positions={sideRoute}
-        pathOptions={{ color: "#818cf8", dashArray: "7 10", weight: 3 }}
-      />
-      {entries.map((entry, index) => (
+      {sideRoutes.map((route, index) => (
+        <Polyline
+          key={index}
+          positions={route}
+          pathOptions={{ color: "#818cf8", dashArray: "7 10", weight: 3 }}
+        />
+      ))}
+      {entries.map((entry) => (
         <CircleMarker
           center={[entry.coordinates.lat, entry.coordinates.lng]}
           key={entry.id}
@@ -97,9 +104,7 @@ function TravelsMap({
           }}
           radius={entry.id === selectedId ? 10 : 7}
           eventHandlers={{ click: () => onSelect(entry.id) }}
-        >
-          <span className="marker-number">{String(index + 1).padStart(2, "0")}</span>
-        </CircleMarker>
+        />
       ))}
       <MapViewport entries={entries} selectedId={selectedId} />
     </MapContainer>
@@ -108,12 +113,10 @@ function TravelsMap({
 
 function TravelCard({
   entry,
-  index,
   isSelected,
   onSelect,
 }: {
   entry: TravelEntry;
-  index: number;
   isSelected: boolean;
   onSelect: (id: string) => void;
 }) {
@@ -124,12 +127,11 @@ function TravelCard({
       onClick={() => onSelect(entry.id)}
     >
       <div className="travel-card-topline">
-        <span className="travel-index">{String(index + 1).padStart(2, "0")}</span>
         <span className="travel-date">{entry.date}</span>
       </div>
       <h2>{entry.location}</h2>
-      <p className="travel-region">{entry.region}</p>
-      <p className="travel-summary">{entry.summary}</p>
+      {entry.region && <p className="travel-region">{entry.region}</p>}
+      {entry.summary && <p className="travel-summary">{entry.summary}</p>}
       <p className="travel-journal">{entry.journal}</p>
       <div className="travel-photos">
         {entry.photos.map((photo) => (
@@ -149,33 +151,30 @@ function TravelCard({
   );
 }
 
-export default function Travels() {
+export default function Travels({ trip }: { trip: TravelTrip }) {
+  const entries = trip.entries;
   const [selectedId, setSelectedId] = useState(entries[0].id);
-  const listRef = useRef<HTMLDivElement>(null);
 
   const selectEntry = (id: string) => {
     setSelectedId(id);
-    if (window.innerWidth < 800) {
-      document.getElementById(`entry-${id}`)?.scrollIntoView({
-        behavior: "smooth",
-        block: "nearest",
-      });
-    }
+    document.getElementById(`entry-${id}`)?.scrollIntoView({
+      behavior: "smooth",
+      block: "nearest",
+    });
   };
 
   return (
     <main className="travels-page">
       <section className="travels-layout">
-        <div className="travels-journal" ref={listRef}>
+        <div className="travels-journal">
           <div className="travels-intro">
-            <h1>{travels.title}</h1>
-            <p>{travels.intro}</p>
+            <h1>{trip.title}</h1>
+            <p>{trip.intro}</p>
           </div>
           <div className="travel-list">
-            {entries.map((entry, index) => (
+            {entries.map((entry) => (
               <TravelCard
                 entry={entry}
-                index={index}
                 isSelected={entry.id === selectedId}
                 key={entry.id}
                 onSelect={selectEntry}
@@ -184,7 +183,12 @@ export default function Travels() {
           </div>
         </div>
         <div className="travels-map-shell">
-          <TravelsMap entries={entries} selectedId={selectedId} onSelect={selectEntry} />
+          <TravelsMap
+            entries={entries}
+            sideTrips={trip.sideTrips}
+            selectedId={selectedId}
+            onSelect={selectEntry}
+          />
         </div>
       </section>
     </main>

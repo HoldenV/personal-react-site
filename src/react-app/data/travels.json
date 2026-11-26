@@ -1,97 +1,101 @@
 {
   "title": "Holden's Van Travels",
-  "intro": "Most of it anyway",
+  "intro": "My first loop of the west, 2026.",
+  "sideTrips": [
+    { "from": "spokane", "stops": ["seattle", "forks"] }
+  ],
   "entries": [
     {
       "id": "edna",
+      "date": "July 31",
       "location": "Edna, Kansas",
       "coordinates": { "lat": 37.0542, "lng": -95.3597 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Home. This is where I built the van and began the journey.",
       "photos": []
     },
     {
       "id": "wichita",
-      "date": "Date coming soon",
+      "date": "July 31",
       "location": "Wichita, Kansas",
       "coordinates": { "lat": 37.6872, "lng": -97.3301 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "It's Wichita. It fine. I've been through it several times, but it did feel uniquely cool to pass through it this time ",
       "photos": []
     },
     {
       "id": "dodge-city",
-      "date": "Date coming soon",
+      "date": "July 31",
       "location": "Dodge City, Kansas",
       "coordinates": { "lat": 37.7528, "lng": -100.0171 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Can't wait to get out of dodge. I've been here before too, but this time it was dark and there were police cars on every street. There are a few neat things to see, but not a lot do to really.",
       "photos": []
     },
     {
       "id": "pueblo",
-      "date": "Date coming soon",
+      "date": "August 1",
       "location": "Pueblo, Colorado",
       "coordinates": { "lat": 38.2544, "lng": -104.6091 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "This was one of the first main Colorado towns I hit. Seemed like a neat little town but I decided not to stop because I wanted to get to the mountains and out of the summer heat ASAP.",
       "photos": []
     },
     {
       "id": "buena-vista",
-      "date": "Date coming soon",
+      "date": "August 1",
       "location": "Buena Vista, Colorado",
       "coordinates": { "lat": 38.8422, "lng": -106.1311 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "They don't call it Buena Vista for nothing. Lot of amazing views. Pike's Peak wasn't far, the Royal Gorge, etc. This would be worth going to again, but I was still just trying to escape the heat that day.",
       "photos": []
     },
     {
       "id": "leadville",
-      "date": "Date coming soon",
+      "date": "August 1",
       "location": "Leadville, Colorado",
       "coordinates": { "lat": 39.2508, "lng": -106.2925 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "We made it! This was the first stop where I really settle and spent some time. Though there were mishaps and learning curves, this was a good place to start the trip. Lot of amazing views, good hiking, and I met some cool people too. This is definitely a place I would come back to. ",
       "photos": []
     },
     {
       "id": "frisco",
-      "date": "Date coming soon",
+      "date": "August 6",
       "location": "Frisco, Colorado",
       "coordinates": { "lat": 39.5744, "lng": -106.0975 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Another near colorado town. I don't think there was a whole lot that was special or unique about Frisco specifically, but it was kinda in the middle of all the places I wanted to see.",
       "photos": []
     },
     {
       "id": "breckenridge",
-      "date": "Date coming soon",
+      "date": "August 6",
       "location": "Breckenridge, Colorado",
       "coordinates": { "lat": 39.4817, "lng": -106.0384 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Super cool place obviously. I did a little hiking and explored the town a little. It would definitely be worth coming back to go skiing here.",
       "photos": []
     },
     {
       "id": "encampment",
-      "date": "Date coming soon",
+      "date": "August 8",
       "location": "Encampment, Wyoming",
       "coordinates": { "lat": 41.2075, "lng": -106.7881 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Super small gem of a town. Beautiful views and friendly people. They offered a free campsite, which was super cool.",
       "photos": []
     },
     {
       "id": "medicine-bow",
-      "date": "Date coming soon",
+      "date": "August 9",
       "location": "Medicine Bow National Forest, Wyoming",
       "coordinates": { "lat": 41.3236, "lng": -106.1942 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Hiked the sugarloaf mountain trail. There are lots of great lakes and views here too. Met some cool people, and saw some of the darkest skies you can see.",
       "photos": []
     },
     {
       "id": "saratoga",
-      "date": "Date coming soon",
+      "date": "August 13",
       "location": "Saratoga, Wyoming",
       "coordinates": { "lat": 41.4547, "lng": -106.8053 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Free Hot Springs! I came back to this place a few times and hung around a few days just because I found the hot springs so enjoyable. Totally free, very relaxing, and I met some interesting people there too.",
       "photos": []
     },
     {
       "id": "grand-teton",
-      "date": "Date coming soon",
+      "date": "August 17",
       "location": "Grand Teton National Park, Wyoming",
       "coordinates": { "lat": 43.7904, "lng": -110.6818 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -99,7 +103,7 @@
     },
     {
       "id": "jackson-hole",
-      "date": "Date coming soon",
+      "date": "August 16",
       "location": "Jackson Hole, Wyoming",
       "coordinates": { "lat": 43.4799, "lng": -110.7624 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -107,7 +111,7 @@
     },
     {
       "id": "yellowstone",
-      "date": "Date coming soon",
+      "date": "August 18",
       "location": "Yellowstone National Park, Wyoming",
       "coordinates": { "lat": 44.428, "lng": -110.5885 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -115,7 +119,7 @@
     },
     {
       "id": "bozeman",
-      "date": "Date coming soon",
+      "date": "August 19",
       "location": "Bozeman, Montana",
       "coordinates": { "lat": 45.677, "lng": -111.0429 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -123,7 +127,7 @@
     },
     {
       "id": "dupuyer",
-      "date": "Date coming soon",
+      "date": "August 20",
       "location": "Dupuyer, Montana",
       "coordinates": { "lat": 48.1675, "lng": -112.3114 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -131,7 +135,7 @@
     },
     {
       "id": "glacier-national-park",
-      "date": "Date coming soon",
+      "date": "August 21",
       "location": "Glacier National Park, Montana",
       "coordinates": { "lat": 48.7596, "lng": -113.787 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -139,7 +143,7 @@
     },
     {
       "id": "sandpoint",
-      "date": "Date coming soon",
+      "date": "August 23",
       "location": "Sandpoint, Idaho",
       "coordinates": { "lat": 48.2766, "lng": -116.5535 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -147,7 +151,7 @@
     },
     {
       "id": "spokane",
-      "date": "Date coming soon",
+      "date": "September 8",
       "location": "Spokane, Washington",
       "coordinates": { "lat": 47.6588, "lng": -117.426 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -155,7 +159,7 @@
     },
     {
       "id": "seattle",
-      "date": "Date coming soon",
+      "date": "September 9",
       "location": "Seattle, Washington",
       "coordinates": { "lat": 47.6062, "lng": -122.3321 },
       "journal": "This is a placeholder for a future journal entry.",
@@ -163,9 +167,41 @@
     },
     {
       "id": "forks",
-      "date": "Date coming soon",
+      "date": "September 10",
       "location": "Forks, Washington",
       "coordinates": { "lat": 47.9504, "lng": -124.3855 },
+      "journal": "This is a placeholder for a future journal entry.",
+      "photos": []
+    },
+    {
+      "id": "pullman",
+      "date": "November 23",
+      "location": "Pullman, Washington",
+      "coordinates": { "lat": 46.7298, "lng": -117.1817 },
+      "journal": "This is a placeholder for a future journal entry.",
+      "photos": []
+    },
+    {
+      "id": "boise",
+      "date": "November 24",
+      "location": "Boise, Idaho",
+      "coordinates": { "lat": 43.615, "lng": -116.2023 },
+      "journal": "This is a placeholder for a future journal entry.",
+      "photos": []
+    },
+    {
+      "id": "salt-lake-city",
+      "date": "November 25",
+      "location": "Salt Lake City, Utah",
+      "coordinates": { "lat": 40.7608, "lng": -111.891 },
+      "journal": "This is a placeholder for a future journal entry.",
+      "photos": []
+    },
+    {
+      "id": "zion-national-park",
+      "date": "November 26",
+      "location": "Zion National Park, Utah",
+      "coordinates": { "lat": 37.2982, "lng": -113.0263 },
       "journal": "This is a placeholder for a future journal entry.",
       "photos": []
     }
