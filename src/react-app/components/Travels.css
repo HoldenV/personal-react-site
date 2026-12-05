@@ -274,23 +274,34 @@
 }
 
 @media (max-width: 799px) {
+  .travels-page {
+    height: 100vh;
+    height: 100dvh;
+    min-height: 0;
+    overflow: hidden;
+  }
+
   .travels-layout {
-    display: flex;
-    flex-direction: column-reverse;
-    height: auto;
-    padding: 1rem 1rem;
+    box-sizing: border-box;
+    display: grid;
+    gap: 0.75rem;
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: minmax(220px, 35dvh) minmax(0, 1fr);
+    height: 100%;
+    padding: 1rem;
   }
 
   .travels-map-shell {
     border-radius: 12px;
-    height: 35vh;
-    min-height: 250px;
+    grid-row: 1;
+    min-height: 0;
   }
 
   .travels-journal {
     border-radius: 12px;
-    min-height: 65vh;
-    overflow: visible;
+    grid-row: 2;
+    min-height: 0;
+    overflow: auto;
     padding: 1.5rem;
   }
 
