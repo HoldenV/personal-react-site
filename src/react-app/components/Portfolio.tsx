@@ -55,7 +55,10 @@ export default function Portfolio() {
                 <span className="location">- Lawrence, KS</span>
               </h3>
               <p className="degree">Bachelor of Science in Computer Science</p>
-              <p className="date">Expected Graduation: December 2025</p>
+              <p className="degree">
+                Undergraduate Certificate in Cybersecurity
+              </p>
+              <p className="date">Graduated: December 2025</p>
             </div>
           </div>
         </section>
@@ -119,11 +122,18 @@ export default function Portfolio() {
             <div className="experience-item">
               <h3>Associate Software Engineer</h3>
               <p className="company">Shamrock Trading Corporation</p>
-              <p className="date">Starting Early 2026</p>
+              <p className="date">2025 - Present</p>
               <ul>
                 <li>
-                  Incoming full-time Associate Software Engineer following
-                  graduation.
+                  Built RESTful and GraphQL APIs deployed on AWS Lambda and
+                  ECS.
+                </li>
+                <li>
+                  Queried and managed PostgreSQL and MongoDB databases.
+                </li>
+                <li>
+                  Designed and optimized reusable React components and service
+                  layers.
                 </li>
               </ul>
             </div>
@@ -249,6 +259,32 @@ export default function Portfolio() {
         <section className="section">
           <div className="glass-box">
             <h2 className="section-title">Featured Projects</h2>
+
+            <div className="project-item">
+              <h3>Python Trading Bot</h3>
+              <a
+                href="https://github.com/HoldenV/jules-experiment"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="project-link"
+              >
+                github.com/HoldenV/jules-experiment
+              </a>
+              <ul>
+                <li>
+                  Developed a system to identify and execute high-potential
+                  swing trades.
+                </li>
+                <li>
+                  Used pandas and NumPy for data analysis and Alpaca for trade
+                  execution.
+                </li>
+                <li>
+                  Used AI coding tools to generate code and iteratively refine
+                  the project.
+                </li>
+              </ul>
+            </div>
 
             <div className="project-item">
               <h3>Flavr - Food Recommendation Platform</h3>
@@ -404,6 +440,7 @@ export default function Portfolio() {
           <div className="glass-box">
             <h2 className="section-title">Notable Achievements</h2>
             <ul className="skills-list">
+              <li>AWS Certified Developer - Associate (DVA-C02)</li>
               <li>Google Data Analytics Certification</li>
               <li>
                 SkillsUSA 2022 State Champion: IoT and Electronics Technology
@@ -429,7 +466,7 @@ export default function Portfolio() {
               , a cellular automaton.
             </p>
             <p className="last-updated">
-              Last Updated: {new Date().toLocaleDateString()}
+              Last Updated: December 5, 2026
             </p>
           </div>
         </footer>
