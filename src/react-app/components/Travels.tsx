@@ -126,9 +126,11 @@ function TravelCard({
       id={`entry-${entry.id}`}
       onClick={() => onSelect(entry.id)}
     >
-      <div className="travel-card-topline">
-        <span className="travel-date">{entry.date}</span>
-      </div>
+      {entry.date && (
+        <div className="travel-card-topline">
+          <span className="travel-date">{entry.date}</span>
+        </div>
+      )}
       <h2>{entry.location}</h2>
       {entry.region && <p className="travel-region">{entry.region}</p>}
       {entry.summary && <p className="travel-summary">{entry.summary}</p>}

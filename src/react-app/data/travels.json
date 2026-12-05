@@ -26,7 +26,7 @@
       "date": "July 31",
       "location": "Dodge City, Kansas",
       "coordinates": { "lat": 37.7528, "lng": -100.0171 },
-      "journal": "Can't wait to get out of dodge. I've been here before too, but this time it was dark and there were police cars on every street. There are a few neat things to see, but not a lot do to really.",
+      "journal": "Can't wait to get out of dodge. I've been here before too, but this time it was dark and there were police cars on every street. There are a few neat things to see, but  really not a lot do.",
       "photos": []
     },
     {
@@ -98,7 +98,7 @@
       "date": "August 17",
       "location": "Grand Teton National Park, Wyoming",
       "coordinates": { "lat": 43.7904, "lng": -110.6818 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "These may be the best mountains in the US. Driving along the massiveflat basin right in front of such tall mountains is crazy. The hiking was great. I met some cool people, and saw the most wildlife here. Lots of great, free campsites. 10/10.",
       "photos": []
     },
     {
@@ -106,7 +106,7 @@
       "date": "August 16",
       "location": "Jackson Hole, Wyoming",
       "coordinates": { "lat": 43.4799, "lng": -110.7624 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Very neat little town. It was very busy, and a little touristy. But, I think it would still be neat, even for locals. This place is a little pricey though.",
       "photos": []
     },
     {
@@ -114,7 +114,7 @@
       "date": "August 18",
       "location": "Yellowstone National Park, Wyoming",
       "coordinates": { "lat": 44.428, "lng": -110.5885 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Yellowstone was why we started making national parks, and that's for a reason. This place is not over-hyped. It's just aweseome. Some of the scenery is otherworldly. It can definitely be busy, so I'd recommend avoided peak times if you can help it. I first went in about 2 hours before sunset, and it was very nice.",
       "photos": []
     },
     {
@@ -122,7 +122,7 @@
       "date": "August 19",
       "location": "Bozeman, Montana",
       "coordinates": { "lat": 45.677, "lng": -111.0429 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "I think because this is one of the largest cities in this area, a lot of the coolest people around flock to it or something. It seemed like a very neat little town. Lots of scenery, and almost all the things you'd expect and need from a city. ",
       "photos": []
     },
     {
@@ -130,7 +130,7 @@
       "date": "August 20",
       "location": "Dupuyer, Montana",
       "coordinates": { "lat": 48.1675, "lng": -112.3114 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "This was a tiny little town on the way to Glacier NP. I only stopped for one night, but I was able to walk around and see most of the town. Neat place.",
       "photos": []
     },
     {
@@ -138,7 +138,7 @@
       "date": "August 21",
       "location": "Glacier National Park, Montana",
       "coordinates": { "lat": 48.7596, "lng": -113.787 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Le piece de resistance. The most beutiful place in the US. Glacier definitley lives up to the hype. I would recommend the hike up swiftcurrent mountain. You get to see a bit of everything, and viewing the rest of the park from the peak is pretty awesome. The scenic drive was a little stressful in the van and with traffic, but the hiking and trails there are just great.",
       "photos": []
     },
     {
@@ -146,7 +146,7 @@
       "date": "August 23",
       "location": "Sandpoint, Idaho",
       "coordinates": { "lat": 48.2766, "lng": -116.5535 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "I feel like this place is mostly for retirees, but that means the town was in very nice condition at least. Everything was super clean and nice. The city is the perfect size and very scenic. Definitely a cool place to stop along the way. ",
       "photos": []
     },
     {
@@ -154,7 +154,7 @@
       "date": "September 8",
       "location": "Spokane, Washington",
       "coordinates": { "lat": 47.6588, "lng": -117.426 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "This is where it all went wrong. It's a neat town. They have some cool things, like the riverfront park. But this is where the van broke down. While it was getting fixed, I went off to Forks and Seattle to stay with a friend. That is reflected with the dotted lines. It all ended up being a neat adventure, but yeah, Spokane is fine... lol",
       "photos": []
     },
     {
@@ -162,7 +162,7 @@
       "date": "September 9",
       "location": "Seattle, Washington",
       "coordinates": { "lat": 47.6062, "lng": -122.3321 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Obviously seattle is amazing. I went in the summer, so it was even more amazing. Lots to see and do. I got to go to the annual tea festival, check our the downtown, and I even got to go out to some bars in capitol hill. Overall, seems like a really cool place and I'll definitely be returning.",
       "photos": []
     },
     {
@@ -170,7 +170,7 @@
       "date": "September 10",
       "location": "Forks, Washington",
       "coordinates": { "lat": 47.9504, "lng": -124.3855 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "This is where I stayed with my friend for a few weeks. I got to explore all of forks, and what an amazing little town it is. It's way more than just Twighlight. There's soem cool retaurants, a taphouse, good hiking , etc. Just a neat little washington town in the rainforest. Very cool and I will be going back there as well.",
       "photos": []
     },
     {
@@ -178,7 +178,7 @@
       "date": "November 23",
       "location": "Pullman, Washington",
       "coordinates": { "lat": 46.7298, "lng": -117.1817 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Back in the van now, this was seemed pretty neat. However, maybe because I was visiting in the winter, it didn't feel as nice as I was hoping it would. I would definitley give it a second chance though.",
       "photos": []
     },
     {
@@ -186,7 +186,7 @@
       "date": "November 24",
       "location": "Boise, Idaho",
       "coordinates": { "lat": 43.615, "lng": -116.2023 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "There is one main road that goes through the entire city. It is busy, long, and just not very well designed. I was pretty uninpressed with Boise. Again, it's probably better in the summer, but it did not seem very cool just off the bat.",
       "photos": []
     },
     {
@@ -194,7 +194,7 @@
       "date": "November 25",
       "location": "Salt Lake City, Utah",
       "coordinates": { "lat": 40.7608, "lng": -111.891 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "SLC is a confusing place. The whole valley feels like one continuous city. It's a lot of urban sprawl. The city core is OK, but it was definitely strangely dead. I went a on a friday night and walked all around downtown, only to see almost no signs of life. The nature is world-class, but the city and culture here definitely feels strange.",
       "photos": []
     },
     {
@@ -202,7 +202,79 @@
       "date": "November 26",
       "location": "Zion National Park, Utah",
       "coordinates": { "lat": 37.2982, "lng": -113.0263 },
-      "journal": "This is a placeholder for a future journal entry.",
+      "journal": "Zion is pretty awesome. The main hiking trail was super busy, even on thanksgiving day, but it was definitely still a good hike. Lots of good view, the mesas are gorgeous, and the atmosphere here is pretty amazing. It's like the desert, but with more trees and life.",
+      "photos": []
+    },
+    {
+      "id": "grand-canyon-national-park",
+      "date": "November 27",
+      "location": "Grand Canyon National Park, Arizona",
+      "coordinates": { "lat": 36.0544, "lng": -112.1401 },
+      "journal": "This is another one that feels obvious. You can't understand it until you've seen it and walked around it a bit. It's just a very cool park. I wish I could have done more hiking here and I will definitely be back.",
+      "photos": []
+    },
+    {
+      "id": "petrified-forest-national-park",
+      "date": "November 30",
+      "location": "Petrified Forest National Park, Arizona",
+      "coordinates": { "lat": 34.9099, "lng": -109.8068 },
+      "journal": "I didn't actually stop here, but I did go right by. Still, I saw a lot of petrified wood samples around here, but it's mostly on the map to show the route I took.",
+      "photos": []
+    },
+    {
+      "id": "saguaro-national-park",
+      "date": "November 30",
+      "location": "Saguaro National Park, Arizona",
+      "coordinates": { "lat": 32.1818, "lng": -110.7299 },
+      "journal": "Being from Kansas, the saguaros really suprrised me. They just look like they're from a different planet. It takes some getting used to, and I definitely just stared at them for way too long. Very neat. I would go back if I could fly, because driving in the desert it not for me.",
+      "photos": []
+    },
+    {
+      "id": "chiricahua-national-park",
+      "date": "December 1",
+      "location": "Chiricahua National Park, Arizona",
+      "coordinates": { "lat": 32.0167, "lng": -109.3547 },
+      "journal": "Our newest national park! This place is pretty cool and unique. The valley is a cool little espace from the desert. The rock formations are crazy, and the overall it was just a cool, pleasant place to be.",
+      "photos": []
+    },
+    {
+      "id": "white-sands-national-park",
+      "date": "December 1",
+      "location": "White Sands National Park, New Mexico",
+      "coordinates": { "lat": 32.7797, "lng": -106.1717 },
+      "journal": "Pure white sand dunes for miles, with mountains all around in the distance. This place was a very cool stop. Also all the space and missile stuff around was cool to see. This place opned my eyes to how much cool goelogy New Mexico has going for it.",
+      "photos": []
+    },
+    {
+      "id": "carlsbad-caverns-national-park",
+      "date": "December 2",
+      "location": "Carlsbad Caverns National Park, New Mexico",
+      "coordinates": { "lat": 32.1745, "lng": -104.5567 },
+      "journal": "It's a massive, massive cave. Just huge open rooms. All the typical cave formations. I didn't get to see the bats, and I wish I had taken a guided tour. So make sure to plan out your trip better than me, but still, it's a very cool place to see regardless.",
+      "photos": []
+    },
+    {
+      "id": "guadalupe-mountains-national-park",
+      "date": "December 2",
+      "location": "Guadalupe Mountains National Park, Texas",
+      "coordinates": { "lat": 31.923, "lng": -104.8647 },
+      "journal": "I decided not to do the park center or do the scenic drive, but you can see most of the mountains from carlsbad caverns area. It's kinda crazy seeing these mountains because it's completely flat and empty for 100s and 100s of miles around. They're also pretty uniquely shaped. Definitley worth seeing if you're in the area.",
+      "photos": []
+    },
+    {
+      "id": "amarillo",
+      "date": "December 3",
+      "location": "Amarillo, Texas",
+      "coordinates": { "lat": 35.222, "lng": -101.8313 },
+      "journal": "Typical texas town. I just drove through and it's mostly here to show the route I took. I can't say I recommend going anywhre in western Texas, Oklahoma, or even Kansas. It's all flat, featureless, endless, boring, plains.",
+      "photos": []
+    },
+    {
+      "id": "edna-return",
+      "date": "December 4",
+      "location": "Edna, Kansas",
+      "coordinates": { "lat": 37.0542, "lng": -95.3597 },
+      "journal": "Back home in Edna, Kansas. Gonna make some repairs and improvements to the van, and who knows where I'll be going next. Probably florida, up the east cost, maybe home, then back west? We'll see.",
       "photos": []
     }
   ]
