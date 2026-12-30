@@ -12,30 +12,32 @@
     "react-leaflet": "5.0.0"
   },
   "devDependencies": {
-    "@cloudflare/vite-plugin": "^1.25.0",
+    "@cloudflare/vite-plugin": "^2.0.0",
     "@eslint/js": "9.29.0",
     "@types/leaflet": "1.9.22",
     "@types/node": "24.0.4",
     "@types/react": "19.0.10",
     "@types/react-dom": "19.0.4",
     "@vitejs/plugin-react": "4.6.0",
+    "cf": "1.4.0",
     "eslint": "9.27.0",
     "eslint-plugin-react-hooks": "5.2.0",
     "eslint-plugin-react-refresh": "0.4.20",
     "globals": "16.2.0",
     "typescript": "5.8.3",
     "typescript-eslint": "8.35.0",
-    "vite": "^6.0.0",
-    "wrangler": "^4.49.0"
+    "vite": "7.3.8"
   },
   "scripts": {
-    "build": "tsc -b && vite build",
-    "cf-typegen": "wrangler types",
-    "check": "tsc && vite build && wrangler deploy --dry-run",
-    "deploy": "npm run build && wrangler deploy",
+    "build": "tsc -b && cf build",
+    "check": "npm run build && cf deploy --dry-run --prebuilt",
+    "deploy": "npm run build && cf deploy --prebuilt",
     "dev": "vite",
     "lint": "eslint .",
     "preview": "npm run build && vite preview"
+  },
+  "engines": {
+    "node": ">=22.19.0"
   },
   "type": "module"
 }

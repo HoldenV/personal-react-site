@@ -17,11 +17,11 @@ export default function Portfolio() {
             />
           </div>
           <p className="summary-text">
-            I'm an early career, full stack software engineer passionate about
-            software development, system design, and cloud computing. Whether
-            I'm implementing something new at work, or diving into a personal
-            project, it's my excitement and dedication to the magic that is
-            technology that drives me to deliver.
+            I'm an experienced full-stack software engineer passionate about
+            software development, system design, and continuous learning.
+            Whether I'm building something new at work or diving into a personal
+            project, it's the excitement and satisfaction of working with
+            technology that keeps me coming back.
           </p>
           <div className="contact-links">
             <a href="mailto:holdenjvail@gmail.com">

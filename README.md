@@ -72,7 +72,7 @@ npm run preview
 Deploy your project to Cloudflare Workers:
 
 ```bash
-npm run build && npm run deploy
+npm run deploy
 ```
 
 ## Additional Resources
